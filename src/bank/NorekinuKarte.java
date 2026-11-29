@@ -16,4 +16,8 @@ public class NorekinuKarte {
 	 public double getBalance() {
 		 return balance;
 	 }
+	 
+	 public String getNumber() {
+		    return number;
+		}
 }
