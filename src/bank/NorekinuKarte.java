@@ -20,4 +20,19 @@ public class NorekinuKarte {
 	 public String getNumber() {
 		    return number;
 		}
+	 
+	 public void depositMoney(double amount) {
+	    if (amount > 0) {
+	        balance = balance + amount;
+	    }
+	}
+
+	 public boolean withdrawMoney(double amount) {
+	    if (amount > 0 && amount <= balance) {
+	        balance = balance - amount;
+	        return true;
+	    }
+
+	    return false;
+	}
 }
